@@ -1,0 +1,7 @@
+| Action                          | Command                                                                                                 |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Run tests (Chromium, headed)    | `npx playwright test --project=chromium --headed --reporter=allure-playwright`                          |
+| Run tests (Chromium, headless)  | `npx playwright test --project=chromium --reporter=allure-playwright`                                   |
+| Run specific test file (headed) | `npx playwright test tests/test_login.spec.js --project=chromium --headed --reporter=allure-playwright` |
+| Generate Allure report          | `allure generate allure-results -o allure-report --clean`                                               |
+| Open Allure report in browser   | `allure open allure-report`                                                                             |

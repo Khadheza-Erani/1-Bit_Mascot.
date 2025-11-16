@@ -1,0 +1,10 @@
+playwright
+expect-playwright
+dotenv
+js-yaml
+axios
+allure-playwright
+jest-retries
+fs-extra
+eslint
+prettier
